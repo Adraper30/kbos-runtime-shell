@@ -1,0 +1,12 @@
+﻿[
+  {
+    "record_id": "CONT-001",
+    "timestamp": "2026-05-20T12:00:00Z",
+    "continuity_state": "archived"
+  },
+  {
+    "record_id": "CONT-002",
+    "timestamp": "2026-05-20T12:05:00Z",
+    "continuity_state": "persistent"
+  }
+]

@@ -1,0 +1,14 @@
+﻿[
+  {
+    "challenge_id": "CHAL-001",
+    "trace_id": "TRACE-001",
+    "status": "under_review",
+    "title": "Replay continuity discrepancy review"
+  },
+  {
+    "challenge_id": "CHAL-002",
+    "trace_id": "TRACE-002",
+    "status": "submitted",
+    "title": "Evidence linkage clarification request"
+  }
+]

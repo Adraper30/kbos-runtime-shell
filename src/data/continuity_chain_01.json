@@ -1,0 +1,7 @@
+﻿{
+  "trace_id": "TRACE-001",
+  "linked_to": [
+    "continuity-record-01",
+    "review-session-02"
+  ]
+}

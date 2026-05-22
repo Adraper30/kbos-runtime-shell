@@ -1,0 +1,14 @@
+﻿[
+  {
+    "trace_id": "TRACE-001",
+    "status": "stable",
+    "event_count": 14,
+    "review_state": "human_review_visible"
+  },
+  {
+    "trace_id": "TRACE-002",
+    "status": "challengeable",
+    "event_count": 9,
+    "review_state": "bounded_visibility"
+  }
+]

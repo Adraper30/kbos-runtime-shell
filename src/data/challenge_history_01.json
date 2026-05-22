@@ -1,0 +1,10 @@
+﻿[
+  {
+    "challenge_id": "CHAL-001",
+    "event": "submitted"
+  },
+  {
+    "challenge_id": "CHAL-001",
+    "event": "human_review_started"
+  }
+]

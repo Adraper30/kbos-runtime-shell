@@ -1,0 +1,10 @@
+﻿{
+  "CHAL-001": {
+    "trace_id": "TRACE-001",
+    "evidence_id": "ART-001"
+  },
+  "CHAL-002": {
+    "trace_id": "TRACE-002",
+    "evidence_id": "ART-002"
+  }
+}

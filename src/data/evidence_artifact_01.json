@@ -1,0 +1,14 @@
+﻿[
+  {
+    "artifact_id": "ART-001",
+    "trace_id": "TRACE-001",
+    "title": "Receipt verification artifact",
+    "integrity": "verified"
+  },
+  {
+    "artifact_id": "ART-002",
+    "trace_id": "TRACE-002",
+    "title": "Replay continuity artifact",
+    "integrity": "stable"
+  }
+]

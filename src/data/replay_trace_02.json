@@ -1,0 +1,14 @@
+﻿[
+  {
+    "event_id": "EVT-101",
+    "timestamp": "09:11",
+    "action": "challenge submitted",
+    "continuity": "reviewable"
+  },
+  {
+    "event_id": "EVT-102",
+    "timestamp": "09:16",
+    "action": "human review initiated",
+    "continuity": "bounded"
+  }
+]
